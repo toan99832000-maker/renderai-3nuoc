@@ -564,7 +564,7 @@ body.lock { overflow: hidden; }
     <div class="btns">
       <a class="btn btn-buy pulse" href="#order"><svg><use href="#i-cart"/></svg>ສັ່ງຊື້ເລີຍ</a>
       <a class="btn btn-line js-wa" href="https://wa.me/qr/IXRJ2EELWWENL1?s=r" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
-      <a class="btn btn-msg js-ms" href="#order"><svg><use href="#i-msg"/></svg> Messenger</a>
+      <a class="btn btn-msg js-ms" href="https://m.me/61597449564530" target="_blank" rel="noopener"><svg><use href="#i-msg"/></svg> Messenger</a>
     </div>
   </div>
 
@@ -644,7 +644,7 @@ body.lock { overflow: hidden; }
         <p>ຕິດຕັ້ງບໍ່ໄດ້ ໃຊ້ບໍ່ເປັນ ຫຼື ມີຄຳຖາມ ທັກມາໄດ້ເລີຍ ທີມງານຊ່ວຍຈົນໃຊ້ໄດ້</p>
         <div class="ty-2btn">
           <a class="btn btn-line js-wa-order" href="https://wa.me/qr/IXRJ2EELWWENL1?s=r" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
-          <a class="btn btn-msg js-msg-order" href="#order"><svg><use href="#i-msg"/></svg>Messenger</a>
+          <a class="btn btn-msg js-msg-order" href="https://m.me/61597449564530" target="_blank" rel="noopener"><svg><use href="#i-msg"/></svg>Messenger</a>
         </div>
       </div>
       <div class="ty-demo">
@@ -760,12 +760,12 @@ body.lock { overflow: hidden; }
 
 <nav class="bar" aria-label="ສັ່ງຊື້">
   <a class="btn btn-line js-wa" href="https://wa.me/qr/IXRJ2EELWWENL1?s=r" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-  <a class="btn btn-msg js-ms" href="#order" aria-label="Messenger"><svg><use href="#i-msg"/></svg></a>
+  <a class="btn btn-msg js-ms" href="https://m.me/61597449564530" target="_blank" rel="noopener" aria-label="Messenger"><svg><use href="#i-msg"/></svg></a>
   <a class="btn btn-buy" href="#order"><svg><use href="#i-cart"/></svg>ສັ່ງຊື້ <span>· 650,000 ກີບ</span></a>
 </nav>
 
 <script>
-  const LINE_URL = "https://wa.me/qr/IXRJ2EELWWENL1?s=r"; const MS_URL = "";
+  const LINE_URL = "https://wa.me/qr/IXRJ2EELWWENL1?s=r"; const MS_URL = "https://m.me/61597449564530";
   (function () {
     const addUrl = LINE_URL;
     
@@ -934,7 +934,7 @@ body.lock { overflow: hidden; }
     if (window.fbq) fbq("track", "ViewContent", { content_name: "Render AI", value: 999, currency: "LAK" });
     let fbIC = false;
     form.addEventListener("focusin", () => { if (!fbIC && window.fbq) { fbIC = true; fbq("track", "InitiateCheckout", { content_name: "Render AI", value: P[pkg()].price, currency: "LAK" }); } });
-    document.addEventListener("click", (e) => { const a = e.target.closest('a[href*="wa.me"], a[href*="whatsapp"], a[href*="m.me/"]'); if (a && window.fbq) fbq("track", "Contact", { content_name: a.href.includes("m.me/") ? "Messenger" : "WhatsApp" }); });
+    document.addEventListener("click", (e) => { const a = e.target.closest('a[href*="wa.me"], a[href*="whatsapp"], a[href^="viber:"], a[href*="m.me/"]'); if (a && window.fbq) fbq("track", "Contact", { content_name: a.href.includes("m.me/") ? "Messenger" : "WhatsApp" }); });
 
     document.querySelectorAll(".js-msg-order").forEach((a) => a.addEventListener("click", () => { try { navigator.clipboard.writeText(orderText); } catch (err) {} }));
     document.querySelectorAll(".js-wa-order").forEach((a) => a.addEventListener("click", () => { try { navigator.clipboard.writeText(orderText); } catch (err) {} }));
