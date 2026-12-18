@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+if(!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){fbq('init','868253372537108');fbq('track','PageView');}
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=868253372537108&ev=PageView&noscript=1" alt=""></noscript>
+<title>Archvault Render AI · 2D floor plan → larawan ng bawat kwarto · Walang credit · ₱1,590</title>
+<meta name="description" content="I-upload ang 2D floor plan, iguhit ang pader, ilagay ang camera, tapos i-render ang lahat ng kwarto sa Google Flow gamit ang sarili mong Google account. Walang credit na bibilhin, hindi na kailangan ng buong 3D model.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="product">
+<meta property="og:locale" content="fil_PH">
+<meta property="og:title" content="Archvault Render AI · 2D floor plan → larawan ng bawat kwarto · Walang credit · ₱1,590">
+<meta property="og:description" content="I-upload ang 2D floor plan, iguhit ang pader, ilagay ang camera, tapos i-render ang lahat ng kwarto sa Google Flow gamit ang sarili mong Google account. Walang credit na bibilhin, hindi na kailangan ng buong 3D model.">
+<meta property="og:image" content="https://toan99832000-maker.github.io/renderai-3nuoc/ph/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Archvault Render AI · 2D floor plan → larawan ng bawat kwarto · Walang credit · ₱1,590">
+<meta name="twitter:description" content="I-upload ang 2D floor plan, iguhit ang pader, ilagay ang camera, tapos i-render ang lahat ng kwarto sa Google Flow gamit ang sarili mong Google account. Walang credit na bibilhin, hindi na kailangan ng buong 3D model.">
+<meta name="twitter:image" content="https://toan99832000-maker.github.io/renderai-3nuoc/ph/og.jpg">
+<meta name="theme-color" content="#08090a">
+<link rel="icon" href="https://sketchup-thuvien2026-th.netlify.app/assets/icons2/00.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Cormorant+Garamond:ital,wght@1,700&display=swap">
+<style>
+/* Layout: fixed mobile shop column (max 480px) centred on a dark drafting-grid backdrop.
+   Order: promo bar > product gallery + price > buy buttons > video > features > order form > FAQ,
+   with a sticky buy bar. Black-and-brass from the plugin UI; LINE green only on LINE actions. */
+:root {
+  --back: #08090a;
+  --ink: #111315;
+  --slab: #1a1d20;
+  --line: #2c3035;
+  --paper: #f1ece2;
+  --mute: #a39f96;
+  --brass: #c9a45c;
+  --brass-hi: #ecc982;
+  --sale: #e5484d;
+  --line-green: #06c755;
+  --ok: #2bd47d;
+  --f-display: "Bai Jamjuree", "IBM Plex Sans", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --f-accent: "Cormorant Garamond", Georgia, serif;
+  --gl: max(16px, env(safe-area-inset-left, 0px));
+  --gr: max(16px, env(safe-area-inset-right, 0px));
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--back);
+  background-image: linear-gradient(rgba(201,164,92,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(201,164,92,.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+  color: var(--paper);
+  font: 400 16px/1.65 var(--f-body);
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 50; background: var(--sale); }
+img, video { max-width: 100%; display: block; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--f-display); margin: 0; line-height: 1.3; text-wrap: balance; }
+p { margin: 0; }
+.it { font-family: var(--f-accent); font-style: italic; color: var(--brass-hi); }
+
+/* ---------- the shop column ---------- */
+.shop { max-width: 480px; margin: 0 auto; background: var(--ink); min-height: 100vh; box-shadow: 0 0 0 1px var(--line), 0 0 80px rgba(0,0,0,.6); padding-bottom: 96px; overflow: hidden; }
+.pad { padding-left: var(--gl); padding-right: var(--gr); }
+.blk { padding-block: 28px; border-top: 8px solid var(--back); }
+.blk-title { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.blk-title h2 { font-size: 22px; font-weight: 700; }
+.blk-title .tag { font-family: var(--f-mono); font-size: 11px; color: var(--brass); border: 1px solid var(--brass); border-radius: 3px; padding: 1px 6px; }
+
+/* promo bar */
+.promo { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: var(--sale); color: #fff; text-align: center; font-weight: 600; font-size: 14px; padding-block: 8px; }
+.promo b { color: #fff3c2; }
+
+/* gallery */
+.gallery { position: relative; }
+@media (max-width: 820px) { html, body { scrollbar-width: none; -ms-overflow-style: none; } html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; } }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.slides::-webkit-scrollbar { display: none; }
+.slides figure { flex: 0 0 100%; margin: 0; scroll-snap-align: start; aspect-ratio: 1 / 1; max-width: 100%; background: #000; position: relative; }
+.slides img { width: 100%; height: 100%; object-fit: cover; }
+.slides figure.contain img { object-fit: contain; background: #e9ebee; padding: 18px; }
+.slides figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(0,0,0,.7); font-size: 13px; padding: 3px 10px; border-radius: 4px; }
+.dots { position: absolute; right: 12px; bottom: 14px; display: flex; gap: 6px; }
+.dots button { width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; }
+.dots button.on { background: var(--brass-hi); width: 20px; border-radius: 4px; }
+.count { position: absolute; right: 12px; top: 12px; background: rgba(0,0,0,.6); font-family: var(--f-mono); font-size: 12px; padding: 2px 8px; border-radius: 10px; }
+
+/* product head */
+.head { padding-block: 18px 22px; display: grid; gap: 12px; }
+.pcard { position: relative; border-radius: 16px; padding: 1.5px; overflow: hidden; isolation: isolate; }
+.pcard::before { content: ""; position: absolute; inset: -60%; z-index: -1; background: conic-gradient(from 0deg, transparent 0 55%, var(--brass-hi) 70%, #fff4d6 75%, var(--brass) 80%, transparent 92%); animation: spin 4.5s linear infinite; }
+.pcard::after { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--line); }
+.pcard-in { position: relative; border-radius: 14.5px; padding: 14px 16px 14px; background: radial-gradient(120% 90% at 0% 0%, rgba(236,201,130,.18), transparent 55%), linear-gradient(160deg, #1c1a16, #111214 70%); overflow: hidden; display: grid; gap: 6px; }
+.pcard-in::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.10), transparent); transform: skewX(-18deg); animation: sweep 3.8s ease-in-out 1.2s infinite; pointer-events: none; }
+.ptop { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pchip { font: 600 11px var(--f-mono); letter-spacing: .08em; color: #1a1408; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); padding: 3px 9px; border-radius: 99px; }
+.once { margin-left: auto; color: #fff; background: var(--sale); font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; box-shadow: 0 0 0 0 rgba(229,72,77,.6); animation: ping 2.2s ease-out infinite; }
+.pline { display: flex; align-items: baseline; gap: 8px; }
+.pline .num { font-family: var(--f-display); font-weight: 700; font-size: 56px; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; background: linear-gradient(100deg, #b98b3e 0%, #ecc982 30%, #fff6dc 45%, #ecc982 60%, #b98b3e 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 4s linear infinite; filter: drop-shadow(0 4px 18px rgba(236,201,130,.25)); }
+.pline .unit { font-family: var(--f-display); font-weight: 600; font-size: 20px; color: var(--paper); }
+.pmeta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--mute); }
+.pmeta span { white-space: normal; }
+.pcard-in { min-width: 0; }
+.htitle { font-size: 30px; font-weight: 700; line-height: 1.25; letter-spacing: -.005em; }
+.htitle .k { background: linear-gradient(90deg, var(--paper), #d9d2c3); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.htitle .yr { font-family: var(--f-accent); font-style: italic; font-weight: 600; font-size: 1.15em; color: var(--brass-hi); position: relative; padding: 0 2px; }
+.htitle .yr::after { content: ""; position: absolute; left: 0; right: 0; bottom: .08em; height: 3px; border-radius: 2px; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); transform-origin: left; transform: scaleX(0); animation: grow .9s cubic-bezier(.2,.8,.2,1) .5s forwards; }
+.htitle .for { font-size: .72em; font-weight: 600; color: var(--mute); letter-spacing: .01em; }
+.hfeat { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.hfeat li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: #d6d0c4; }
+.hfeat li::before { content: ""; width: 7px; height: 7px; flex: none; transform: rotate(45deg); background: var(--brass-hi); box-shadow: 0 0 10px rgba(236,201,130,.7); }
+.hfeat b { color: var(--paper); font-weight: 700; }
+.head > * { opacity: 0; transform: translateY(14px); animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+.head > *:nth-child(2) { animation-delay: .12s; } .head > *:nth-child(3) { animation-delay: .24s; } .head > *:nth-child(4) { animation-delay: .36s; } .head > *:nth-child(5) { animation-delay: .48s; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes sweep { 0% { left: -60%; } 55%, 100% { left: 130%; } }
+@keyframes shine { to { background-position: -220% 0; } }
+@keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(229,72,77,.55); } 80%, 100% { box-shadow: 0 0 0 10px rgba(229,72,77,0); } }
+@keyframes grow { to { transform: scaleX(1); } }
+@keyframes rise { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pcard::before, .pcard-in::after, .pline .num, .once { animation: none; } .head > * { animation: none; opacity: 1; transform: none; } .htitle .yr::after { animation: none; transform: none; } }
+.badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.badge { background: var(--slab); border: 1px solid var(--line); border-radius: 8px; padding: 10px 6px; text-align: center; font-size: 13px; line-height: 1.35; }
+.badge b { display: block; font-family: var(--f-display); font-size: 16px; color: var(--brass-hi); }
+.btns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 10px; padding: 14px 16px; font-family: var(--f-display); font-weight: 700; font-size: 17px; text-decoration: none; cursor: pointer; text-align: center; }
+.btn-buy { background: linear-gradient(180deg, var(--brass-hi), #b98a3a); color: #1d1405; box-shadow: 0 8px 22px rgba(201,164,92,.28); }
+.btn-line { background: var(--line-green); color: #fff; }
+.btn-wide { width: 100%; font-size: 19px; padding: 16px; }
+.btn svg { width: 22px; height: 22px; flex: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+}
+
+/* video */
+.video { border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+.video video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+
+/* feature cards */
+.feats { display: grid; gap: 14px; }
+.feat { background: var(--slab); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.feat img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; max-width: 100%; }
+.feat .plate { background: #e9ebee; padding: 14px; }
+.feat .plate img { aspect-ratio: auto; object-fit: contain; }
+.feat .txt { padding: 14px 16px 16px; display: grid; gap: 6px; }
+.feat h3 { font-size: 18px; display: flex; gap: 10px; align-items: baseline; }
+.feat h3 span { font-family: var(--f-mono); font-size: 12px; color: var(--brass); }
+.feat p { color: var(--mute); font-size: 15px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.chips span { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+
+/* before/after */
+.compare { position: relative; aspect-ratio: 960 / 819; max-width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); user-select: none; }
+.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare .after { clip-path: inset(0 0 0 var(--pos, 50%)); }
+.compare .handle { position: absolute; top: 0; bottom: 0; left: var(--pos, 50%); width: 2px; background: var(--brass-hi); pointer-events: none; }
+.compare .handle::after { content: "⟷"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%; background: var(--brass); color: #1a1406; display: grid; place-items: center; font-size: 18px; }
+.compare .lbl { position: absolute; top: 10px; background: rgba(0,0,0,.72); font-size: 12px; padding: 2px 8px; border-radius: 4px; }
+.compare .l { left: 10px; } .compare .r { right: 10px; color: var(--brass-hi); }
+.compare input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: ew-resize; }
+
+/* steps */
+.steps { display: grid; gap: 10px; }
+.step { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px; align-items: center; background: var(--slab); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.step i { font-style: normal; width: 40px; height: 40px; border-radius: 50%; background: var(--brass); color: #1a1406; display: grid; place-items: center; font-family: var(--f-display); font-weight: 700; font-size: 18px; }
+.step b { font-family: var(--f-display); }
+.step p { color: var(--mute); font-size: 14px; }
+
+/* order form */
+.order { background: linear-gradient(180deg, rgba(201,164,92,.10), rgba(201,164,92,0) 160px); }
+.pkg { display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; gap: 12px; align-items: center; border: 1px solid var(--brass); border-radius: 12px; padding: 10px 14px; background: var(--slab); cursor: pointer; }
+.pkg input { width: 20px; height: 20px; accent-color: var(--brass); margin: 0; }
+.pkg b { font-family: var(--f-display); font-size: 17px; display: block; }
+.pkg small { color: var(--mute); font-size: 13px; }
+.pkg .p { font-family: var(--f-display); font-weight: 700; font-size: 22px; color: var(--brass-hi); white-space: nowrap; text-align: right; line-height: 1.1; }
+.pkg .p small { display: block; font-family: var(--f-body); font-weight: 500; font-size: 11px; color: var(--mute); }
+.pkgs { display: grid; gap: 8px; }
+.pkg .badge { font-style: normal; font-family: var(--f-body); font-size: 11px; font-weight: 600; background: var(--sale); color: #fff; border-radius: 99px; padding: 1px 8px; margin-left: 6px; vertical-align: 2px; }
+.pkg { border-color: var(--line); }
+.pkg:has(input:checked) { border-color: var(--brass); background: linear-gradient(180deg, rgba(201,164,92,.14), rgba(201,164,92,.04)); }
+form { display: grid; gap: 14px; margin-top: 16px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 600; font-size: 14px; color: var(--mute); }
+.field label em { color: var(--sale); font-style: normal; }
+.field input, .field textarea { width: 100%; background: #0c0e10; border: 1px solid var(--line); border-radius: 10px; padding: 13px 14px; font-size: 16px; }
+.field input:focus, .field textarea:focus { border-color: var(--brass); outline: none; }
+.field textarea { min-height: 64px; resize: vertical; }
+.field.bad textarea { border-color: var(--sale); }
+.field .err { color: var(--sale); font-size: 13px; }
+.field.bad input { border-color: var(--sale); }
+.pay { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.pay label { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 10px; padding: 12px; background: #0c0e10; cursor: pointer; font-weight: 500; font-size: 15px; }
+.pay label:has(input:checked) { border-color: var(--brass); background: rgba(201,164,92,.1); }
+.pay input { accent-color: var(--brass); margin: 0; }
+.summary { border: 1px dashed var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; font-size: 15px; }
+.summary div { display: flex; justify-content: space-between; gap: 12px; }
+.summary .muted { color: var(--mute); }
+.summary .total { border-top: 1px solid var(--line); padding-top: 8px; font-family: var(--f-display); font-weight: 700; font-size: 20px; }
+.summary .total span:last-child { color: var(--brass-hi); }
+.note { color: var(--mute); font-size: 13px; text-align: center; }
+
+/* success */
+.done { display: grid; gap: 14px; text-align: center; }
+.done .tick { width: 64px; height: 64px; border-radius: 50%; background: var(--ok); margin: 0 auto; display: grid; place-items: center; }
+.done h3 { font-size: 22px; }
+.done pre { text-align: left; white-space: pre-wrap; background: #0c0e10; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font: 14px/1.6 var(--f-body); margin: 0; }
+.done .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.ty-code { font-size: 15px; } .ty-code b { font-family: var(--f-mono); color: var(--brass-hi); letter-spacing: .04em; }
+.ty-line { display: grid; gap: 8px; text-align: left; border: 1px solid rgba(6,199,85,.45); background: rgba(6,199,85,.08); border-radius: 12px; padding: 14px; }
+.ty-line b { font-size: 16px; } .ty-line p { margin: 0; color: var(--mute); font-size: 14px; }
+.ferr { color: #ff8a80; font-size: 14px; text-align: center; margin: 0; }
+.btn-ghost { background: transparent; border: 1px solid var(--line); color: var(--paper); }
+.lineid { font-family: var(--f-mono); color: var(--paper); }
+
+
+/* thank-you v2 */
+.ty-hero { position: relative; border-radius: 14px; overflow: hidden; min-height: 190px; display: grid; align-content: end; justify-items: center; gap: 6px; padding: 18px 14px 16px; background: #0c0e10 center/cover no-repeat; }
+.ty-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,9,10,.25) 0%, rgba(8,9,10,.82) 55%, rgba(8,9,10,.96) 100%); }
+.ty-hero > * { position: relative; }
+.ty-hero .tick { width: 58px; height: 58px; animation: typop .5s cubic-bezier(.2,1.6,.4,1) both; box-shadow: 0 0 0 8px rgba(43,212,125,.18); }
+.ty-hero h3 { font-size: 24px; margin: 4px 0 0; }
+.ty-hero .ty-code { margin: 0; }
+@keyframes typop { from { transform: scale(.3); opacity: 0; } to { transform: none; opacity: 1; } }
+.ty-stat { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; color: var(--mute); margin: 0; }
+.ty-stat i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--brass); border-top-color: transparent; animation: tyspin .8s linear infinite; flex: none; }
+.ty-stat.ok { color: var(--ok); } .ty-stat.ok i { animation: none; border: 0; background: var(--ok); }
+.ty-stat.bad { color: #ffb4a8; background: rgba(229,72,77,.12); border: 1px solid rgba(229,72,77,.5); border-radius: 10px; padding: 10px; } .ty-stat.bad i { display: none; }
+@keyframes tyspin { to { transform: rotate(360deg); } }
+.ty-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; text-align: left; counter-reset: ty; }
+.ty-steps li { counter-increment: ty; display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; font-size: 14px; color: var(--mute); }
+.ty-steps li::before { content: counter(ty); width: 30px; height: 30px; border-radius: 50%; background: var(--brass); color: #111; font-weight: 700; display: grid; place-items: center; }
+.ty-steps b { display: block; color: var(--paper); font-size: 15px; margin-bottom: 2px; }
+.ty-help { display: grid; gap: 10px; text-align: left; border: 1px solid rgba(201,164,92,.45); background: rgba(201,164,92,.07); border-radius: 12px; padding: 14px; }
+.ty-help > b { font-size: 16px; } .ty-help > p { margin: 0; color: var(--mute); font-size: 14px; }
+.ty-2btn { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
+.ty-2btn .btn { padding-left: 8px; padding-right: 8px; font-size: 15px; }
+.ty-demo { display: grid; gap: 8px; text-align: left; }
+.ty-demo b { font-size: 16px; } .ty-demo p { margin: 0; color: var(--mute); font-size: 14px; }
+.ty-demo video { width: 100%; border-radius: 12px; border: 1px solid var(--line); background: #000; aspect-ratio: 16/9; }
+/* faq */
+/* icon guide */
+.tb { background: var(--slab); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; overflow: hidden; }
+.tb summary { cursor: pointer; list-style: none; padding: 13px 16px; display: flex; align-items: center; gap: 10px; }
+.tb summary::-webkit-details-marker { display: none; }
+.tb summary b { font-family: var(--f-display); font-size: 17px; flex: 1; min-width: 0; }
+.tb summary small { font-family: var(--f-mono); font-size: 11px; color: var(--brass); white-space: nowrap; }
+.tb summary::after { content: "+"; color: var(--brass); font-size: 18px; }
+.tb[open] summary::after { content: "−"; }
+.tb .hint { padding: 0 16px 10px; color: var(--mute); font-size: 13px; }
+.ico-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.ico-list li { display: grid; grid-template-columns: 22px 44px 1fr; gap: 10px; align-items: start; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.ico-list li:last-child { border-bottom: 0; }
+.ico-list .n { font-family: var(--f-mono); font-size: 11px; color: var(--mute); padding-top: 13px; }
+.ico-list .ic { width: 44px; height: 44px; border-radius: 9px; background: #e9ebee; display: grid; place-items: center; }
+.ico-list .ic img { width: 38px; height: 38px; }
+.ico-list b { display: block; font-size: 15px; line-height: 1.35; }
+.ico-list p { color: var(--mute); font-size: 14px; line-height: 1.5; margin-top: 2px; }
+/* library demo */
+.lstats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; margin-bottom: 14px; }
+.lstats div { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; padding: 10px 4px; text-align: center; }
+.lstats b { display: block; font-family: var(--f-display); font-size: 18px; color: var(--brass-hi); }
+.lstats span { font-size: 12px; color: var(--mute); }
+.ltabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px 12px; padding: 0 16px; }
+.ltabs::-webkit-scrollbar { display: none; }
+.lt { flex: none; border: 1px solid var(--line); background: var(--slab); color: var(--paper); border-radius: 99px; padding: 8px 14px; font: 500 14px var(--f-body); cursor: pointer; }
+.lt small { margin-left: 6px; font-family: var(--f-mono); font-size: 11px; color: var(--mute); }
+.lt.on { background: var(--brass); border-color: var(--brass); color: #111; }
+.lt.on small { color: #3a2e14; }
+.lp { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; }
+.lp figure, .houses figure { margin: 0; background: var(--slab); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.lp img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: #fff; display: block; }
+.lp figcaption, .houses figcaption { padding: 8px 10px 10px; display: grid; gap: 2px; }
+.lp b, .houses b { font-size: 14px; line-height: 1.35; }
+.lp span, .houses span { font-family: var(--f-mono); font-size: 11px; color: var(--brass); }
+.houses small { font-size: 12px; color: var(--mute); }
+.lnote { color: var(--mute); font-size: 13px; margin: 10px 0 18px; }
+.lh { font-size: 18px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+.lh small { font: 12px var(--f-mono); color: var(--mute); }
+.houses { display: grid; grid-auto-flow: column; grid-auto-columns: 72%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 0 16px 4px; scrollbar-width: none; }
+.houses::-webkit-scrollbar { display: none; }
+.houses figure { scroll-snap-align: start; }
+.houses img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.qr { display: grid; grid-template-columns: 104px 1fr; gap: 14px; align-items: center; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; padding: 12px; text-align: left; }
+.qr img { width: 104px; height: 104px; border-radius: 8px; background: #fff; }
+.qr b { display: block; font-size: 15px; margin-bottom: 4px; }
+.qr p { color: var(--mute); font-size: 13px; }
+
+/* */
+.nsec { border: 1px solid var(--brass); border-radius: 14px; padding: 16px 12px; background: linear-gradient(180deg, rgba(236,201,130,.08), transparent 60%); }
+.nsec .lead { color: var(--mute); font-size: 15px; margin: -6px 0 14px; }
+.nsec h3 { font-size: 17px; margin: 18px 0 10px; display: flex; gap: 8px; align-items: center; }
+.nsec h3 i { font-style: normal; font-family: var(--f-mono); font-size: 12px; color: #111; background: var(--brass-hi); border-radius: 4px; padding: 1px 7px; }
+.ngrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.ngrid figure { margin: 0; }
+.ngrid figure.w { grid-column: 1 / -1; }
+.ngrid img, .ngrid video { width: 100%; aspect-ratio: 16 / 10; border-radius: 10px; background: #fff; object-fit: contain; display: block; border: 1px solid var(--line); }
+.ngrid img { cursor: zoom-in; }
+.ngrid figcaption { font-size: 13px; font-weight: 600; margin-top: 5px; line-height: 1.3; }
+.ngrid figcaption span { display: block; font-weight: 500; font-size: 12px; color: var(--mute); }
+.nchips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 2px; }
+.nchips b { font-size: 13px; background: #7ee2a8; color: #07301b; border-radius: 99px; padding: 3px 11px; }
+/* gallery viewer */
+.lp figure, .houses figure { cursor: pointer; transition: transform .2s ease, border-color .2s ease; }
+.lp figure:active, .houses figure:active { transform: scale(.97); }
+.lp figure:hover, .houses figure:hover { border-color: var(--brass); }
+.viewer { position: fixed; inset: 0; z-index: 60; background: var(--back); display: grid; grid-template-rows: auto 1fr auto; animation: vin .25s ease; }
+.viewer[hidden] { display: none !important; }
+@keyframes vin { from { opacity: 0; transform: translateY(16px); } }
+.v-head { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--line); max-width: 720px; width: 100%; margin: 0 auto; }
+.v-head div { flex: 1; min-width: 0; display: grid; }
+.v-head b { font-family: var(--f-display); font-size: 18px; }
+.v-head small { font: 12px var(--f-mono); color: var(--brass); }
+.v-x { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--slab); color: var(--paper); font-size: 16px; cursor: pointer; }
+.v-body { overflow-y: auto; overscroll-behavior: contain; padding: 12px 16px 20px; display: grid; gap: 14px; align-content: start; max-width: 720px; width: 100%; margin: 0 auto; }
+.v-body figure { margin: 0; background: #fff; border-radius: 10px; overflow: hidden; }
+.v-body img { width: 100%; height: auto; display: block; }
+.v-body figcaption { background: var(--slab); color: var(--paper); padding: 8px 12px; font-size: 13px; display: flex; justify-content: space-between; gap: 10px; }
+.v-body figcaption span { font-family: var(--f-mono); color: var(--brass); white-space: nowrap; }
+.v-foot { padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); max-width: 720px; width: 100%; margin: 0 auto; }
+body.lock { overflow: hidden; }
+/* shop products strip (Shopee-style) */
+.shop-h { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+.shop-h h2 { font-family: var(--f-display); font-size: 20px; margin: 0; }
+.shop-h span { font: 12px var(--f-mono); color: var(--brass); }
+.splist { display: grid; grid-auto-flow: column; grid-auto-columns: 46%; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: none; }
+.splist::-webkit-scrollbar { display: none; }
+.sp { scroll-snap-align: start; display: flex; flex-direction: column; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; color: var(--paper); text-decoration: none; transition: border-color .2s, transform .2s; }
+.sp:hover { border-color: var(--brass); }
+.sp:active { transform: scale(.97); }
+.sp-img { position: relative; aspect-ratio: 1; background: #0d0e10; }
+.sp-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sp-img i { position: absolute; top: 0; right: 0; font-style: normal; font-weight: 700; font-size: 12px; padding: 4px 8px; border-bottom-left-radius: 8px; }
+.sp-off { background: #fff1e6; color: #e8462c; }
+.sp-new { background: var(--brass); color: #1a1408; }
+.sp-b { padding: 8px 10px 10px; display: grid; gap: 4px; }
+.sp-b b { font-size: 13px; font-weight: 500; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sp-pr { margin: 0; font-weight: 700; font-size: 17px; color: #ff7a59; }
+.sp-pr s { font-weight: 400; font-size: 12px; color: var(--mute); margin-left: 4px; }
+.sp-tg { margin: 0; font-size: 11.5px; color: var(--mute); }
+@media (min-width: 640px) { .splist { grid-auto-columns: 31%; } }
+/* studio (full plugin demo) */
+.studio { position: fixed; inset: 0; z-index: 70; background: #111214; animation: vin .25s ease; }
+.studio iframe { width: 100%; height: 100%; border: 0; display: block; }
+/* demo cta under order form */
+.democta { display: grid; grid-template-columns: 1fr auto; gap: 10px 12px; align-items: center; margin-top: 16px; padding: 12px; border: 1px solid var(--brass); border-radius: 14px; background: linear-gradient(135deg, rgba(201,163,92,.14), rgba(201,163,92,.03)); color: var(--paper); text-decoration: none; position: relative; overflow: hidden; }
+.democta::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255,240,200,.18) 50%, transparent 70%); transform: translateX(-100%); animation: dcsh 3.2s ease-in-out infinite; pointer-events: none; }
+@keyframes dcsh { 60%, 100% { transform: translateX(100%); } }
+.dc-imgs { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.dc-imgs img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 8px; display: block; }
+.dc-txt { display: grid; gap: 2px; min-width: 0; }
+.dc-txt b { font-family: var(--f-display); font-size: 17px; }
+.dc-txt span { font-size: 12.5px; color: var(--mute); }
+.dc-go { background: var(--brass); color: #1a1408; font-weight: 700; font-size: 14px; padding: 9px 14px; border-radius: 999px; white-space: nowrap; }
+.democta:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) { .democta::after { animation: none; } }
+/* fast order */
+.jump { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; border-radius: 12px; background: linear-gradient(90deg, var(--brass), var(--brass-hi)); color: #16120a; font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 8px 24px rgba(201,164,92,.25); }
+.jump svg { flex: none; animation: nudge 1.4s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(3px); } }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+#order-form { gap: 12px; }
+.opt summary { cursor: pointer; list-style: none; color: var(--brass); font-size: 14px; font-weight: 600; padding: 2px 0; }
+.opt summary::-webkit-details-marker { display: none; }
+.opt[open] summary { margin-bottom: 8px; }
+.trust { list-style: none; margin: -4px 0 0; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--mute); }
+.trust li::before { content: "✓ "; color: var(--ok); font-weight: 700; }
+.bar { transition: transform .3s ease, opacity .3s ease; }
+.bar.off { transform: translate(-50%, 110%); opacity: 0; pointer-events: none; }
+[hidden] { display: none !important; }
+.faq { display: grid; gap: 8px; }
+.faq details { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; }
+.faq summary { cursor: pointer; padding: 13px 16px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--brass); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 16px 14px; color: var(--mute); font-size: 15px; }
+.foot { text-align: center; color: var(--mute); font-size: 13px; padding-block: 20px; }
+
+/* sticky buy bar */
+.bar { position: fixed; left: 50%; transform: translateX(-50%); bottom: 0; z-index: 45; width: 100%; max-width: 480px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; padding: 10px var(--gr) calc(10px + env(safe-area-inset-bottom, 0px)) var(--gl); background: rgba(17,19,21,.97); border-top: 1px solid var(--line); }
+.bar .btn { padding: 13px 14px; }
+.bar .btn-line { width: 56px; padding: 0; }
+.bar .btn-buy span { font-weight: 500; font-size: 15px; opacity: .85; }
+</style>
+<style>
+.video video { aspect-ratio: 9 / 16; object-fit: contain; background: #000; }
+.feat img.full { aspect-ratio: auto; object-fit: contain; background: #fff; }
+.pages { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+.pages figure { margin: 0; background: #fff; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.pages img { width: 100%; display: block; cursor: zoom-in; }
+.pages figcaption { font-size: 12px; color: #444; text-align: center; padding: 4px; }
+.cmp-wrap { overflow-x: auto; }
+.cmp { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.cmp th, .cmp td { padding: 9px 5px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
+.cmp th { font-family: var(--f-display); font-size: 13px; line-height: 1.25; }
+.cmp th small { display: block; color: var(--brass-hi); font-size: 17px; font-weight: 700; margin-top: 2px; }
+.cmp td:first-child, .cmp th:first-child { text-align: left; color: var(--mute); padding-left: 0; }
+.cmp .y { color: var(--ok); font-weight: 700; }
+.cmp .n { color: var(--mute); }
+.cmp .hl { background: rgba(201,164,92,.10); }
+.mods { display: grid; gap: 8px; }
+.mods details { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; }
+.mods summary { cursor: pointer; padding: 12px 14px; list-style: none; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: center; }
+.mods summary::-webkit-details-marker { display: none; }
+.mods summary i { font-style: normal; width: 34px; height: 34px; border-radius: 50%; background: var(--brass); color: #1a1406; display: grid; place-items: center; font-weight: 700; }
+.mods summary small { display: block; color: var(--mute); font-size: 12px; font-weight: 500; }
+.mods ol { margin: 0; padding: 0 14px 12px 58px; display: grid; gap: 4px; font-size: 14px; color: var(--mute); }
+.demos, .mgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.demo, .mgrid figure { margin: 0; }
+.demo video, .mgrid img { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: #000; object-fit: cover; object-position: top; display: block; border: 1px solid var(--line); }
+.demo figcaption, .mgrid figcaption { font-size: 13px; font-weight: 600; margin-top: 5px; line-height: 1.3; }
+.demo figcaption span, .mgrid figcaption span { display: block; font-weight: 500; font-size: 12px; color: var(--mute); }
+.nums { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; margin-bottom: 12px; }
+.nums div { background: var(--slab); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.nums b { display: block; font-family: var(--f-display); font-size: 24px; color: var(--brass-hi); }
+.nums span { font-size: 13px; color: var(--mute); }
+.spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+.spec td { padding: 9px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.spec td:first-child { color: var(--mute); width: 34%; }
+.btn-msg { background: #0084ff; color: #fff; }
+.btns .btn-msg { grid-column: 1 / -1; }
+.bar { grid-template-columns: auto auto minmax(0, 1fr); }
+.bar .btn-msg { width: 56px; padding: 0; }
+.msg-row { margin-top: 10px; }
+.ty-msg { display: grid; gap: 8px; text-align: left; border: 2px solid #0084ff; background: rgba(0,132,255,.12); border-radius: 12px; padding: 14px; margin-bottom: 10px; }
+.ty-msg b { font-size: 16px; } .ty-msg p { margin: 0; color: var(--mute); font-size: 14px; }
+.s11 { position: relative; overflow: hidden; border: 2px solid var(--ok); border-radius: 14px; padding: 16px; background: linear-gradient(160deg, rgba(31,157,85,.22), rgba(31,157,85,.04) 70%); display: grid; gap: 10px; }
+.s11 .big { display: flex; align-items: center; gap: 12px; }
+.s11 .big i { font-style: normal; flex: none; width: 58px; height: 58px; border-radius: 50%; background: var(--ok); color: #fff; display: grid; place-items: center; font-family: var(--f-display); font-weight: 800; font-size: 20px; box-shadow: 0 0 0 6px rgba(31,157,85,.2); }
+.s11 h2 { font-size: 22px; line-height: 1.25; }
+.s11 h2 em { font-style: normal; color: #7ee2a8; }
+.s11 ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.s11 li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; font-size: 15px; }
+.s11 li::before { content: "✓"; width: 22px; height: 22px; border-radius: 50%; background: rgba(31,157,85,.25); color: #7ee2a8; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+.s11 .btn { justify-self: stretch; }
+.zoom { position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.92); display: grid; place-items: center; padding: 12px; }
+.zoom img { max-width: 100%; max-height: 100%; object-fit: contain; }
+</style>
+<style>.demo-flag { background: #fff3c2; color: #3a2c00; font-size: 13px; font-weight: 600; text-align: center; padding-block: 6px; }
+.slides figure svg { width: 100%; height: 100%; display: block; }
+.soon { border: 1px dashed var(--brass); border-radius: 12px; padding: 18px 16px; display: grid; gap: 8px; text-align: center; background: rgba(201,164,92,.06); }
+.soon b { font-family: var(--f-display); font-size: 18px; color: var(--brass-hi); }
+.soon p { color: var(--mute); font-size: 14px; }
+.demo video { aspect-ratio: 9 / 16; object-fit: cover; object-position: top; }
+.mgrid img { object-fit: contain; background: #fff; cursor: zoom-in; }
+.slides figure.contain img { padding: 10px; }
+/* banner đầu trang */
+.slides figure.banner { background: radial-gradient(120% 90% at 20% 0%, #2a2418 0%, #111315 55%, #08090a 100%); overflow: hidden; }
+.banner .bn-3d { position: absolute; left: 4%; top: 31%; width: 62%; height: auto; border-radius: 10px; border: 2px solid rgba(236,201,130,.5); box-shadow: 0 10px 30px rgba(0,0,0,.6); background: #fff; object-fit: contain; }
+.banner .bn-sheet { position: absolute; right: 4%; top: 42%; width: 54%; height: auto; border-radius: 6px; transform: rotate(3deg); box-shadow: 0 14px 34px rgba(0,0,0,.7); border: 3px solid #fff; background: #fff; object-fit: contain; }
+.banner .bn-arrow { position: absolute; left: 55%; top: 40%; font-size: 40px; color: var(--brass-hi); text-shadow: 0 2px 10px rgba(0,0,0,.8); z-index: 2; }
+.banner .bn-top { position: absolute; left: 0; right: 0; top: 4%; text-align: center; padding: 0 12px; }
+.banner .bn-chip { display: inline-block; font-family: var(--f-mono); font-size: 11px; color: var(--brass); border: 1px solid var(--brass); border-radius: 4px; padding: 1px 8px; letter-spacing: .04em; }
+.banner h2 { font-size: clamp(24px, 7.4vw, 34px); color: #fff; margin-top: 6px; line-height: 1.15; }
+.banner h2 b { color: var(--brass-hi); white-space: nowrap; }
+.banner .bn-top p { color: #d6d0c4; font-size: 14px; margin-top: 2px; }
+.banner .bn-price { position: absolute; left: 4%; bottom: 19%; display: grid; gap: 6px; z-index: 3; }
+.banner .bn-price span { background: #111315e6; border: 1px solid var(--brass); color: #f1ece2; border-radius: 10px; padding: 4px 10px; font-size: 13px; line-height: 1.2; }
+.banner .bn-price span.hot { background: var(--sale); border-color: #ff8b8e; }
+.banner .bn-price b { display: block; font-family: var(--f-display); font-size: 22px; color: #fff; }
+.banner .bn-feat { position: absolute; left: 0; right: 0; bottom: 9%; margin: 0; padding: 0 10px; list-style: none; display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.banner .bn-feat li { font-size: 12px; font-weight: 600; color: #07301b; background: #7ee2a8; border-radius: 99px; padding: 2px 10px; }
+.slides figure.vid video { width: 100%; height: 100%; object-fit: cover; background: #fff; }
+/* dải ảnh công cụ */
+.tools-sec { padding-block: 18px 6px; }
+.tools { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; }
+.tools figure { flex: 0 0 62%; margin: 0; scroll-snap-align: start; background: var(--slab); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.tools img { width: 100%; height: 220px; object-fit: contain; background: #fff; cursor: zoom-in; display: block; }
+.tools figcaption { font-size: 13px; font-weight: 600; padding: 7px 10px; }
+.consult { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; margin-bottom: 14px; padding: 12px 14px; border-radius: 12px; background: rgba(6,199,85,.12); border: 1.5px solid #06c755; text-decoration: none; color: var(--paper); }
+.consult svg { width: 40px; height: 40px; color: #06c755; }
+.consult b { display: block; font-size: 15px; } .consult small { color: var(--mute); font-size: 13px; }
+.pkg .p s.was, .pmeta s { color: var(--mute); font-weight: 400; font-size: .8em; margin-right: 4px; }
+.pkg .p s.was { display: block; }
+.banner .bn-price i.off { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; background: var(--sale); color: #fff; border-radius: 4px; padding: 0 5px; margin-bottom: 2px; }
+
+.pays { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0 4px; }
+.pay { display: flex; gap: 8px; align-items: center; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--slab); cursor: pointer; font-size: 15px; }
+.pay:has(input:checked) { border-color: var(--brass); background: linear-gradient(180deg, rgba(201,164,92,.14), rgba(201,164,92,.04)); }
+.pay input { accent-color: var(--brass); width: 18px; height: 18px; margin: 0; }
+
+/* mục icon công cụ: bấm vào icon nảy */
+.tl-hint { color: var(--mute); font-size: 14px; margin: -4px 0 10px; }
+.tl-grid { display: grid; gap: 10px; }
+@media (min-width: 640px) { .tl-grid { grid-template-columns: 1fr 1fr; } }
+.tl-it { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 64px 1fr 16px; gap: 14px; align-items: center; padding: 10px 14px 10px 10px; border-radius: 16px; background: var(--slab); border: 1px solid var(--line); position: relative; overflow: hidden; -webkit-tap-highlight-color: transparent; transition: border-color .25s, transform .25s, background .25s; }
+.tl-it:hover { border-color: var(--brass); }
+.tl-it:focus-visible { outline: 2px solid var(--brass-hi); outline-offset: 2px; }
+.tl-ic { width: 64px; height: 64px; border-radius: 16px; display: grid; place-items: center; background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.tl-g .tl-ic { background: #15120c; }
+.tl-ic img { width: 52px; height: 52px; display: block; }
+.tl-tx b { display: block; font-family: var(--f-display); font-size: 17px; color: var(--paper); line-height: 1.25; }
+.tl-tx small { display: block; font-size: 13.5px; color: var(--mute); line-height: 1.45; margin-top: 2px; }
+.tl-go { font-style: normal; font-size: 26px; color: var(--brass); transition: transform .3s; }
+.tl-o { --c: #e8935a; } .tl-p { --c: #8b7fd6; } .tl-n { --c: #3fbf7f; } .tl-g { --c: #ecc982; }
+.tl-it::after { content: ""; position: absolute; left: 42px; top: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--c); opacity: 0; transform: translate(-50%,-50%) scale(1); pointer-events: none; }
+.tl-it.hop { border-color: var(--c); background: linear-gradient(90deg, color-mix(in srgb, var(--c) 18%, transparent), var(--slab) 70%); }
+.tl-it.hop .tl-ic { animation: tlHop .75s cubic-bezier(.28,.84,.42,1); }
+.tl-it.hop::after { animation: tlRing .7s ease-out; }
+.tl-it.hop .tl-go { transform: translateX(4px); color: var(--c); }
+.tl-it.hop .tl-tx b { color: var(--c); }
+@keyframes tlHop { 0% { transform: translateY(0) scale(1,1) } 18% { transform: translateY(0) scale(1.12,.86) } 42% { transform: translateY(-22px) scale(.92,1.1) rotate(-6deg) } 62% { transform: translateY(0) scale(1.1,.9) } 78% { transform: translateY(-6px) scale(.98,1.03) rotate(2deg) } 100% { transform: translateY(0) scale(1,1) } }
+@keyframes tlRing { 0% { opacity: .55; transform: translate(-50%,-50%) scale(1) } 100% { opacity: 0; transform: translate(-50%,-50%) scale(26) } }
+.tl-it.in-wait { opacity: 0; transform: translateY(16px); }
+.tl-it.in { animation: tlIn .55s cubic-bezier(.2,.9,.3,1.25) var(--d) both; }
+@keyframes tlIn { from { opacity: 0; transform: translateY(18px) scale(.96) } to { opacity: 1; transform: none } }
+@media (prefers-reduced-motion: reduce) { .tl-it.hop .tl-ic, .tl-it.hop::after, .tl-it.in { animation: none; } .tl-it.in-wait { opacity: 1; transform: none; } }
+</style>
+<script data-ldp-identity>window.LadiPageScript=window.LadiPageScript||{};window.LadiPageScript.runtime=Object.assign({},window.LadiPageScript.runtime||{},{"ladipage_id":"6b255b9a4f249a6ce584d4f2","store_id":"67063ea72e6658001261e54a","time_zone":7,"publish_platform":"LADIPAGE"});</script></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-line" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5C6.2 2.5 1.5 6.3 1.5 11c0 4.2 3.7 7.7 8.8 8.4.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5 1.1-.5 6-3.5 8.2-6.1 1.5-1.6 2.3-3.3 2.3-5.2 0-4.7-4.7-8.5-10.5-8.5Z"/><path fill="#06c755" d="M7.2 13.6H5.1V9.4c0-.3-.2-.5-.5-.5s-.5.2-.5.5v4.7c0 .3.2.5.5.5h2.6c.3 0 .5-.2.5-.5s-.2-.5-.5-.5Zm1.7-4.7c-.3 0-.5.2-.5.5v4.7c0 .3.2.5.5.5s.5-.2.5-.5V9.4c0-.3-.2-.5-.5-.5Zm5.5 0c-.3 0-.5.2-.5.5v2.9l-2.4-3.2c-.1-.1-.2-.2-.4-.2-.3 0-.5.2-.5.5v4.7c0 .3.2.5.5.5s.5-.2.5-.5v-2.9l2.4 3.3c.1.1.2.2.4.2.3 0 .5-.2.5-.5V9.4c0-.3-.2-.5-.5-.5Zm4 1c.3 0 .5-.2.5-.5s-.2-.5-.5-.5h-2.6c-.3 0-.5.2-.5.5v4.7c0 .3.2.5.5.5h2.6c.3 0 .5-.2.5-.5s-.2-.5-.5-.5h-2.1v-1.3h2.1c.3 0 .5-.2.5-.5s-.2-.5-.5-.5h-2.1V9.9h2.1Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></symbol><symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2M9.5 20.5h.01M17.5 20.5h.01"/></symbol>
+<symbol id="i-msg" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.2 7.1V22l3-1.7c1.2.3 2.5.5 3.8.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2Zm1 12.9-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7-5.4 5.8Z"/></symbol></svg>
+
+
+<div class="shop" id="top">
+  <div class="promo pad">🏠 <b>Archvault Render AI</b> · <b>Ipadala ang plan, kunin ang larawan ng bawat kwarto</b> · Walang credit · <b>₱1,590</b></div>
+
+  <div class="gallery">
+    <div class="slides" id="slides">
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/bn_hero.jpg" alt="Archvault Render AI"><figcaption>Isang plan, lahat ng kwarto</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/plan2d.jpg" alt="1. 2D plan mula sa client" loading="lazy"><figcaption>1. 2D plan mula sa client</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_color.jpg" alt="2. Kulayan ang plan ~30 segundo" loading="lazy"><figcaption>2. Kulayan ang plan ~30 segundo</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_walls.jpg" alt="3. Iguhit ang pader, 3D na ang kwarto" loading="lazy"><figcaption>3. Iguhit ang pader, 3D na ang kwarto</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_cams.jpg" alt="4. Kung saan ang camera, doon ang larawan" loading="lazy"><figcaption>4. Kung saan ang camera, doon ang larawan</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_done.jpg" alt="5. I-render lahat ng camera, isang click" loading="lazy"><figcaption>5. I-render lahat ng camera, isang click</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r1.jpg" alt="Sala + kusina" loading="lazy"><figcaption>Sala + kusina · Anggulo 1 sa 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r2.jpg" alt="Sulok ng sofa" loading="lazy"><figcaption>Sulok ng sofa · Anggulo 2 sa 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r3.jpg" alt="Kwarto 1" loading="lazy"><figcaption>Kwarto 1 · Anggulo 3 sa 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r4.jpg" alt="Kwarto 2" loading="lazy"><figcaption>Kwarto 2 · Anggulo 4 sa 5</figcaption></figure>
+      <figure class="contain"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r5.jpg" alt="Mula sa itaas" loading="lazy"><figcaption>Mula sa itaas · Anggulo 5 sa 5</figcaption></figure>
+    </div>
+    <span class="count" id="count">1/11</span>
+    <div class="dots" id="dots"></div>
+  </div>
+
+  <div class="head pad">
+    <div class="pcard">
+      <div class="pcard-in">
+        <div class="ptop"><span class="pchip">Render AI</span><span class="once">Bank transfer o COD</span></div>
+        <div class="pline"><span class="unit" style="margin:0 4px 0 0">₱</span><span class="num" data-to="1590">1,590</span></div>
+        <div class="pmeta"><span>✓ <s>₱3,180</s> 50% off · <b>transfer ₱1,590</b> makukuha agad ang install link</span><span>✓ <b>USB package ₱1,990</b> ihahatid sa bahay, cash on delivery (COD)</span><span>✓ <b>Render sa Google Flow</b> gamit ang sarili mong Google account, walang credit</span><span>✓ SketchUp plugin + web app · may Filipino at English</span></div>
+      </div>
+    </div>
+    <h1 class="htitle"><span class="k">RENDER AI</span> gawing magandang larawan<br>ang 2D plan ng bawat kwarto <span class="yr">walang credit</span><br><span class="for">Kulayan ang plan, iguhit ang pader, ilagay ang camera, i-click ang render. Kumpleto ang bawat anggulong inilagay mo.</span></h1>
+    <ul class="hfeat">
+      <li><b>~30 segundo</b> bawat larawan</li><li><b>0 credit</b> sariling Google account mo</li><li><b>Camera 45° / 90°</b> sa 2D plan o paikutin sa 3D</li><li><b>Walang 3D model</b> ng buong bahay, isang plan lang</li>
+    </ul>
+    <div class="btns">
+      <a class="btn btn-buy pulse" href="#order"><svg><use href="#i-cart"/></svg>Order na</a>
+      <a class="btn btn-line js-wa" href="#order"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <a class="btn btn-msg js-ms" href="#order"><svg><use href="#i-msg"/></svg> Messenger</a>
+    </div>
+  </div>
+
+  <section class="blk pad order" id="order">
+    <div class="blk-title"><span class="tag">A-01</span><h2>Order · Bank transfer o COD</h2></div>
+    <a class="consult js-wa" href="#order"><svg><use href="#i-wa"/></svg><span><b>May tanong? Mag-WhatsApp, libre ang konsulta</b><small>Ipadala ang plan mo, susubukan naming i-render muna</small></span></a>
+    <div id="order-form-wrap">
+      <div class="pkgs">
+        <label class="pkg" for="pkg-cai">
+          <input type="radio" id="pkg-cai" name="pkg" value="cai" checked>
+          <span><b>Transfer package<i class="badge">50% off</i></b><small><b>Transfer ₱1,590, makukuha agad ang install link + video tutorial</b></small></span>
+          <span class="p"><s class="was">₱3,180</s>₱1,590</span>
+        </label>
+        <label class="pkg" for="pkg-vip">
+          <input type="radio" id="pkg-vip" name="pkg" value="vip">
+          <span><b>USB package · COD</b><small><b>Ihahatid ang USB sa bahay, magbayad pagdating + tutulungan mag-install</b></small></span>
+          <span class="p">₱1,990</span>
+        </label>
+      </div>
+      <div class="pays" role="radiogroup" aria-label="Paraan ng bayad" hidden>
+        <label class="pay"><input type="radio" name="pay" value="CK" checked><span>Bank transfer</span></label>
+        <label class="pay"><input type="radio" name="pay" value="COD"><span>Cash on delivery (COD)</span></label>
+      </div>
+      <form id="order-form" novalidate>
+        <div class="two">
+          <div class="field" id="f-name">
+            <label for="o-name">Pangalan ng tatanggap <em>*</em></label>
+            <input id="o-name" name="name" autocomplete="name" enterkeyhint="next" placeholder="Buong pangalan">
+            <span class="err" hidden>Ilagay ang pangalan</span>
+          </div>
+          <div class="field" id="f-phone">
+            <label for="o-phone">Mobile number (WhatsApp) <em>*</em></label>
+            <input id="o-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next" maxlength="16" placeholder="09XXXXXXXXX">
+            <span class="err" hidden>Mali ang number · halimbawa 0917 123 4567</span>
+          </div>
+        </div>
+        <div class="field" id="f-addr">
+          <label for="o-addr">Delivery address <em>*</em></label>
+          <textarea id="o-addr" name="address" autocomplete="street-address" rows="2" placeholder="House no., street, barangay, city, province" enterkeyhint="done"></textarea>
+          <span class="err" hidden>Ilagay ang delivery address</span>
+        </div>
+        <details class="opt"><summary>+ Ibang WhatsApp number (optional)</summary>
+          <div class="field" id="f-line"><input id="o-line" name="whatsapp" type="tel" inputmode="tel" autocomplete="off" placeholder="WhatsApp number mo"></div>
+        </details>
+        <input id="o-web" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn btn-buy btn-wide pulse" type="submit"><svg><use href="#i-cart"/></svg>Kumpirmahin ang order · <span id="buy-price">₱1,590</span></button>
+        <p class="ferr" id="o-err" role="alert" hidden></p>
+        <p class="note" id="buy-note"></p>
+        <ul class="trust"><li>Install link + video tutorial</li><li>Bank transfer o COD</li><li>Tatawag muna bago ipadala</li></ul>
+      </form>
+    </div>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <div class="ty-hero" style="background-image:url('https://toan99832000-maker.github.io/renderai-3nuoc/ph/r1.jpg')">
+        <div class="tick"><svg width="32" height="32" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7" fill="none" stroke="#07301b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Salamat sa order mo!</h3>
+        <p class="ty-code">Order code <b id="ty-code">—</b></p>
+      </div>
+      <p class="ty-stat" id="ty-stat" role="status"><i></i><span>Ipinapadala ang order sa shop…</span></p>
+      <ol class="ty-steps">
+        <li><div><b>Mag-WhatsApp at ipadala ang order code</b>Kumpirmahin ang package at paraan ng bayad (transfer / COD)</div></li>
+        <li><div><b>Kunin ang install link</b>₱1,590 package: pagka-transfer, makukuha agad ang link · tutulungan kang mag-install sa WhatsApp</div></li>
+        <li><div><b>₱1,990 package: USB ihahatid sa bahay (COD)</b>Ipapadala ang tracking number sa WhatsApp · tatawag kami sa <span id="ty-phone" class="lineid"></span></div></li>
+      </ol>
+      <div class="ty-line">
+        <b>Susunod: ipadala ang order code sa WhatsApp</b>
+        <p>Pindutin ang button, kopya na ang detalye ng order. Buksan ang WhatsApp ng shop, i-paste at i-send.</p>
+        <a class="btn btn-line btn-wide js-wa-order" href="#order"><svg><use href="#i-wa"/></svg>Ipadala ang order sa WhatsApp</a>
+      </div>
+      <pre id="order-text"></pre>
+      <div class="row">
+        <button class="btn btn-ghost" type="button" id="copy-order">Kopyahin ang detalye</button>
+        <button class="btn btn-ghost" type="button" id="edit-order">Mag-order ulit</button>
+      </div>
+      <div class="ty-help">
+        <b>Kailangan ng tulong?</b>
+        <p>Hindi ma-install, hindi pa alam gamitin, o may tanong? Mag-message lang, tutulungan ka namin hanggang gumana.</p>
+        <div class="ty-2btn">
+          <a class="btn btn-line js-wa-order" href="#order"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="btn btn-msg js-msg-order" href="#order"><svg><use href="#i-msg"/></svg>Messenger</a>
+        </div>
+      </div>
+      <div class="ty-demo">
+        <b>Habang naghihintay, panoorin ang demo</b>
+        <p>2D plan → ilagay ang camera → larawan ng bawat kwarto</p>
+        <video src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/demo.mp4" poster="https://toan99832000-maker.github.io/renderai-3nuoc/ph/demo.jpg" controls playsinline preload="none" style="max-width:360px;margin-inline:auto;display:block"></video>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk pad" id="new">
+    <div class="nsec">
+    <div class="blk-title"><span class="tag">NEW</span><h2>Ano ang nasa program</h2></div>
+    <p class="lead">Mula sa isang plan hanggang render ng bawat kwarto, isang program lang</p>
+    <div class="nchips"><b>Kulayan ang plan</b><b>Iguhit ang pader</b><b>Pinto / bintana</b><b>Camera</b><b>45° / 90°</b><b>Google Flow</b><b>Walang credit</b></div>
+    <h3><i>01</i>Kulayan ang 2D plan sa isang click</h3>
+    <div class="ngrid">
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/plan2d.jpg" alt="2D plan" loading="lazy"><figcaption>2D plan<span>Line plan na ipinadala ng client</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/plan.jpg" alt="May kulay na ang plan" loading="lazy"><figcaption>May kulay na ang plan<span>Sahig, furniture, tama ang posisyon</span></figcaption></figure>
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_upload.jpg" alt="I-upload ang plan sa program" loading="lazy"><figcaption>I-upload ang plan sa program<span>Piliin ang tingin mula sa itaas</span></figcaption></figure>
+    </div>
+    <h3><i>02</i>Iguhit ang pader, 3D na ang kwarto</h3>
+    <div class="ngrid">
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_walls.jpg" alt="Iguhit ang pader ayon sa plan" loading="lazy"><figcaption>Iguhit ang pader ayon sa plan<span>Snap ng points parang AutoCAD, may sukat</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_doors.jpg" alt="Lagyan ng pinto at bintana" loading="lazy"><figcaption>Lagyan ng pinto at bintana<span>I-drag mula sa isang point papunta sa isa</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_3d.jpg" alt="Paikutin sa 3D" loading="lazy"><figcaption>Paikutin sa 3D<span>Kita ang kwarto bago i-render</span></figcaption></figure>
+    </div>
+    <h3><i>03</i>Kung saan ang camera, doon ang larawan</h3>
+    <div class="ngrid">
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_cams.jpg" alt="Ilagay ang camera sa plan" loading="lazy"><figcaption>Ilagay ang camera sa plan<span>I-drag ang camera kung saan mo gusto</span></figcaption></figure>
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_fov.jpg" alt="Piliin ang anggulo" loading="lazy"><figcaption>Piliin ang anggulo<span>45° o 90°</span></figcaption></figure>
+    </div>
+    <h3><i>04</i>I-render lahat ng camera sa isang click</h3>
+    <div class="ngrid">
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/a_done.jpg" alt="I-render lahat ng camera" loading="lazy"><figcaption>I-render lahat ng camera<span>Isang click, kumpleto ang larawan</span></figcaption></figure>
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r1.jpg" alt="Sala + kusina" loading="lazy"><figcaption>Sala + kusina<span>Anggulo 1 sa 5</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r2.jpg" alt="Sulok ng sofa" loading="lazy"><figcaption>Sulok ng sofa<span>Anggulo 2 sa 5</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r3.jpg" alt="Kwarto 1" loading="lazy"><figcaption>Kwarto 1<span>Anggulo 3 sa 5</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r4.jpg" alt="Kwarto 2" loading="lazy"><figcaption>Kwarto 2<span>Anggulo 4 sa 5</span></figcaption></figure>
+      <figure><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/r5.jpg" alt="Mula sa itaas" loading="lazy"><figcaption>Mula sa itaas<span>Anggulo 5 sa 5</span></figcaption></figure>
+    </div>
+    <div class="ngrid" style="margin-top:14px">
+      <figure class="w"><img src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/bn_steps.jpg" alt="4 na hakbang, mula plan hanggang larawan" loading="lazy"></figure>
+    </div>
+    </div>
+  </section>
+
+  <section class="pad" style="margin:4px 0 14px">
+    <div class="s11">
+      <div class="big"><i>1</i><h2>Gustong makita ng client, pero wala pang 3D model<br><em>Magsimula sa plan</em></h2></div>
+      <ul>
+        <li>Hindi na kailangang mag-model ng buong bahay, mag-ilaw at mag-material nang ilang araw</li><li>Colored plan + larawan ng bawat kwarto, maipapakita sa client sa unang araw</li><li>Render gamit ang sarili mong Google account, walang credit</li><li>Hindi kailangan ng malakas na GPU, kahit ordinaryong laptop</li>
+      </ul>
+      <a class="btn btn-line btn-wide js-wa" href="#order"><svg><use href="#i-wa"/></svg>Ipadala ang plan, susubukan naming i-render</a>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-02</span><h2>2-minutong demo video</h2></div>
+    <div class="video" style="max-width:360px;margin-inline:auto;aspect-ratio:9/16">
+      <video src="https://toan99832000-maker.github.io/renderai-3nuoc/ph/demo.mp4" poster="https://toan99832000-maker.github.io/renderai-3nuoc/ph/demo.jpg" controls playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover" aria-label="Demo video ng Render AI"></video>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-03</span><h2>Para kanino</h2></div>
+    <div class="steps">
+      <div class="step"><i>📐</i><div><b>Interior designer</b><p>Maipakita ang idea sa client sa unang araw na may plan ka</p></div></div><div class="step"><i>🪚</i><div><b>Contractor at gumagawa ng furniture</b><p>May larawan ang quotation, mas madaling ma-close ang deal</p></div></div><div class="step"><i>🏢</i><div><b>Real estate agent at developer</b><p>Larawan ng sample unit mula sa condo floor plan, lahat ng anggulo</p></div></div>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-04</span><h2>Lumang paraan vs Render AI</h2></div>
+    <div class="cmp-wrap"><table class="cmp">
+      <thead><tr><th></th><th>Lumang paraan</th><th class="hl">Render AI</th></tr></thead>
+      <tbody>
+        <tr><td>Simula</td><td class="n">Buong 3D model ng bahay</td><td class="y hl">Isang 2D plan lang</td></tr><tr><td>Kulayan ang plan</td><td class="n">Sa Photoshop</td><td class="y hl">✓ ~30 segundo</td></tr><tr><td>Larawan bawat anggulo</td><td class="n">Ikaw ang mag-aayos ng camera at ilaw</td><td class="y hl">✓ Ilagay ang camera, i-click</td></tr><tr><td>Gastos sa render</td><td class="n">Bumili ng credit / malakas na PC</td><td class="y hl">✓ Sariling Google account</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-05</span><h2>Gamitin sa 4 na hakbang</h2></div>
+    <div class="steps">
+      <div class="step"><i>1</i><div><b>Kulayan ang plan</b><p>I-upload ang 2D plan, piliin ang tingin mula sa itaas, i-click ang render</p></div></div><div class="step"><i>2</i><div><b>Iguhit ang pader at pinto</b><p>I-click sa linya ng pader, snap parang AutoCAD, tapos lagyan ng pinto at bintana</p></div></div><div class="step"><i>3</i><div><b>Ilagay ang camera</b><p>I-drag ang camera sa 2D plan o paikutin sa 3D, tapos ilagay ang camera sa anggulong ito</p></div></div><div class="step"><i>4</i><div><b>I-render lahat</b><p>Piliin ang walang credit, isang click lang, larawan na ang bawat camera</p></div></div>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-06</span><h2>Specifications</h2></div>
+    <table class="spec"><tbody>
+      <tr><td>Para sa</td><td>SketchUp 2024 · 2025 at web browser</td></tr><tr><td>Operating system</td><td>Windows 10 / 11</td></tr><tr><td>Render</td><td>Google Flow gamit ang Google account mo (kailangan ng internet)</td></tr><tr><td>Wika</td><td>Filipino · English · Thai · Lao · Khmer · Indonesian · Vietnamese</td></tr><tr><td>Login</td><td>Gamit ang mobile number</td></tr><tr><td>Computer</td><td>Hindi kailangan ng malakas na GPU, kahit ordinaryong laptop</td></tr><tr><td>Presyo</td><td>Transfer ₱1,590 (install link) · USB ₱1,990 cash on delivery</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-07</span><h2>Madaling mag-order sa 3 hakbang</h2></div>
+    <div class="steps">
+      <div class="step"><i>1</i><div><b>Sagutan ang order form</b><p>Pangalan, mobile number at delivery address</p></div></div><div class="step"><i>2</i><div><b>Kokontakin ka namin</b><p>Kumpirmasyon sa WhatsApp · transfer ₱1,590 makukuha agad ang link, o USB ₱1,990 COD</p></div></div><div class="step"><i>3</i><div><b>Gamitin agad</b><p>May problema? Mag-WhatsApp, tutulungan ka namin</p></div></div>
+    </div>
+  </section>
+
+  <section class="blk pad">
+    <div class="blk-title"><span class="tag">A-08</span><h2>Mga madalas itanong</h2></div>
+    <div class="faq">
+      <details open><summary>Kailangan bang bumili ng render credit?</summary><p>Hindi. Ipinapadala ng program ang render sa Google Flow gamit ang sarili mong Google account.</p></details><details><summary>Kailangan bang may 3D model muna?</summary><p>Hindi. Magsimula sa 2D plan. Ang program ang gagawa ng kwarto mula sa pader na iginuhit mo.</p></details><details><summary>Gaano katugma ang larawan sa plan?</summary><p>Ang posisyon ng pader, pinto at bintana ay mula sa iginuhit mo. Mas maayos ang guhit, mas tugma ang larawan.</p></details><details><summary>Mahirap bang i-install?</summary><p>Patakbuhin ang installer, ilagay ang mobile number, kusang mai-install sa SketchUp at maaayos ang wika. May problema? Mag-WhatsApp sa amin.</p></details><details><summary>Paano magbayad?</summary><p>Transfer ₱1,590 at makukuha agad ang install link, o piliin ang USB package ₱1,990 na ihahatid sa bahay, magbayad pagdating (COD).</p></details>
+    </div>
+  </section>
+
+  <div class="pad" style="margin-bottom:16px"><div class="msg-row"><a class="btn btn-line btn-wide js-wa" href="#order"><svg><use href="#i-wa"/></svg>Mag-WhatsApp sa shop</a></div></div>
+  <p class="foot pad">© 2026 Archvault · Render AI</p>
+</div>
+
+<nav class="bar" aria-label="Order">
+  <a class="btn btn-line js-wa" href="#order" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+  <a class="btn btn-msg js-ms" href="#order" aria-label="Messenger"><svg><use href="#i-msg"/></svg></a>
+  <a class="btn btn-buy" href="#order"><svg><use href="#i-cart"/></svg>Order <span>· ₱1,590</span></a>
+</nav>
+
+<script>
+  const LINE_URL = "#order"; const MS_URL = "";
+  (function () {
+    const addUrl = LINE_URL;
+    
+    
+    const fmt = (n) => n.toLocaleString("en-US"); const money = (n) => "\u20b1" + fmt(n) + "";
+
+    // price count-up
+    const pn = document.querySelector(".pline .num");
+    let counting = false;
+    if (pn && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      counting = true;
+      const to = +pn.dataset.to, t0 = performance.now() + 350, d = 1100;
+      const tick = (t) => { if (!counting) return; const k = Math.min(1, Math.max(0, (t - t0) / d)); const e = 1 - Math.pow(1 - k, 3); pn.textContent = fmt(Math.round(to * e)); if (k < 1) requestAnimationFrame(tick); else counting = false; };
+      pn.textContent = "0"; requestAnimationFrame(tick);
+    }
+
+    // gallery dots + counter
+    const slides = document.getElementById("slides");
+    const n = slides.children.length;
+    const dots = document.getElementById("dots");
+    const count = document.getElementById("count");
+    for (let i = 0; i < n; i++) {
+      const b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-label", "Larawan " + (i + 1));
+      b.addEventListener("click", () => slides.scrollTo({ left: i * slides.clientWidth, behavior: "smooth" }));
+      dots.appendChild(b);
+    }
+    const sync = () => {
+      const i = Math.round(slides.scrollLeft / slides.clientWidth);
+      [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i));
+      count.textContent = (i + 1) + "/" + n;
+    };
+    slides.addEventListener("scroll", () => requestAnimationFrame(sync));
+    sync();
+
+    // tap a book page / slide to zoom
+    document.addEventListener("click", (e) => {
+      const img = e.target.closest(".pages img, .feat img.full, #slides figure.contain img, .mgrid img, .tools img, .ngrid img");
+      if (!img) return;
+      const box = document.createElement("div"); box.className = "zoom"; box.setAttribute("role", "dialog");
+      const im = document.createElement("img"); im.src = img.src; im.alt = img.alt; box.append(im);
+      box.addEventListener("click", () => box.remove()); document.body.append(box);
+    });
+    addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".zoom").forEach((z) => z.remove()); });
+
+    // lesson clips: play while on screen, tap to pause / play
+    const demos = [...document.querySelectorAll(".demo video, .ngrid video")];
+    const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) e.target.play().catch(() => {}); else e.target.pause(); }), { threshold: 0.6 }) : null;
+    demos.forEach((dv) => { if (io) io.observe(dv); dv.addEventListener("click", () => (dv.paused ? dv.play().catch(() => {}) : dv.pause())); });
+
+    // hide sticky bar while the order form is on screen
+    const bar = document.querySelector(".bar"), ord = document.getElementById("order");
+    if (bar && ord && "IntersectionObserver" in window) new IntersectionObserver(([e]) => bar.classList.toggle("off", e.isIntersecting), { threshold: 0.15 }).observe(ord);
+
+
+    // mục icon: bấm nảy, cuộn tới thì hiện lần lượt
+    const tls = [...document.querySelectorAll(".tl-it")];
+    tls.forEach((b) => b.addEventListener("click", () => { b.classList.remove("hop"); void b.offsetWidth; b.classList.add("hop"); }));
+    tls.forEach((b) => b.addEventListener("animationend", (e) => { if (e.animationName === "tlHop") setTimeout(() => b.classList.remove("hop"), 900); }));
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      tls.forEach((b) => b.classList.add("in-wait"));
+      const tio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.remove("in-wait"); e.target.classList.add("in"); tio.unobserve(e.target); } }), { threshold: 0.2 });
+      tls.forEach((b) => tio.observe(b));
+    }
+    // order form
+    const form = document.getElementById("order-form");
+    const wrap = document.getElementById("order-form-wrap");
+    const done = document.getElementById("done");
+    const pre = document.getElementById("order-text");
+    const v = (id) => document.getElementById(id).value.trim();
+    const mark = (fid, bad) => { const f = document.getElementById(fid); f.classList.toggle("bad", bad); f.querySelector(".err").hidden = !bad; };
+    let orderText = "";
+    const P = {"cai": {"name": "Archvault Render AI · Transfer package (install link)", "price": 1590, "note": "Transfer ₱1,590, makukuha agad ang install link", "sheet": "Render AI PH CK link"}, "vip": {"name": "Archvault Render AI · USB package (COD)", "price": 1990, "note": "Ihahatid ang USB sa bahay, cash on delivery", "sheet": "Render AI PH USB COD"}};document.querySelectorAll('input[name="pkg"]').forEach((x) => x.addEventListener("change", () => { const c = document.querySelector('input[name="pay"][value="' + (x.value === "vip" ? "COD" : "CK") + '"]'); if (c && x.checked) c.checked = true; }));
+    const PAYN = {"CK": "Bank transfer", "COD": "Cash on delivery (COD)"}; const payV = () => (document.querySelector('input[name="pay"]:checked') || {}).value || "CK"; const pay = () => PAYN[payV()];
+    const pkg = () => document.querySelector('input[name="pkg"]:checked').value;
+    const syncPkg = () => {
+      const k = P[pkg()];
+      document.getElementById("buy-price").textContent = money(k.price);
+      document.getElementById("buy-note").textContent = k.note + " · Bayad: " + pay();
+      if (pn) { counting = false; pn.dataset.to = k.price; pn.textContent = fmt(k.price); }
+    };
+    document.querySelectorAll('input[name="pkg"], input[name="pay"]').forEach((r) => r.addEventListener("change", syncPkg)); syncPkg();
+
+    // Google Sheet of the shop (same Apps Script as plu-th). Combo orders are marked apart: form "th_combo", code prefix "CB".
+    // Apps Script must list "th_combo" in FORM_CHI_SHEET (sheet only, no Pancake / warehouse) BEFORE this page goes live.
+    // Đơn về Google Sheet của shop (Apps Script chung). Dùng form "th_combo" (chỉ ghi Sheet, không đẩy kho);
+    // sản phẩm ghi "Archvault Render AI", mã đơn RA.... Sheet từ chối / lỗi mạng -> chuyển khách sang LINE.
+    const ORDER_URL = "https://script.google.com/macros/s/AKfycbzFThYR0IfaI0ce9Ah2GzJ_jc6KAIssOIetWWCTaairn4va_eZaPBfCY0kY4Mr7UCqG/exec";
+    const UTM = (() => { const q = new URLSearchParams(location.search); return { source: (q.get("utm_source") || (q.get("fbclid") ? "facebook" : q.get("ttclid") ? "tiktok" : "")).slice(0, 60), campaign: (q.get("utm_campaign") || "").slice(0, 100) }; })();
+    const errEl = document.getElementById("o-err");
+    const submitBtn = form.querySelector('button[type="submit"]');
+    let sending = false;
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (sending) return;
+      errEl.hidden = true; if (v("o-web")) { e.preventDefault(); return; }
+      const name = v("o-name"), phone = ((p) => { p = p.replace(/^\+?63/, "0"); if (!p.startsWith("0")) p = "0" + p; return p; })(v("o-phone").replace(/[^0-9+]/g, "")), line = v("o-line");
+      const addr = v("o-addr");
+      const badName = !name, badPhone = !/^09\d{9}$/.test(phone), badAddr = addr.length < 10;
+      mark("f-name", badName); mark("f-phone", badPhone); mark("f-addr", badAddr);
+      if (badName || badPhone || badAddr) {
+        document.querySelector(".field.bad input, .field.bad textarea").focus();
+        return;
+      }
+      const k = pkg(), K = P[k];
+      let code = "RA" + Date.now().toString(36).toUpperCase().slice(-6);
+      const order = { code, product: K.name, qty: 1, price: K.price, total: K.price, currency: "PHP",
+        name, phone, address: addr, note: ["RENDER AI", K.sheet, "Thanh toan: " + (payV() === "COD" ? "COD" : "chuyen khoan"), "Nuoc: PH", line ? "WhatsApp: " + line : ""].filter(Boolean).join(" · "),
+        form: "th_combo", source: UTM.source, campaign: UTM.campaign, lang: "fil", created_at: new Date().toISOString() };
+      sending = true;
+      // Hiện trang cảm ơn NGAY, gửi Sheet chạy nền (Apps Script mất ~10s).
+      const render = (c) => {
+        orderText = ["Order code: " + c, "Package: " + K.name, "Presyo: " + money(K.price), "Bayad: " + pay(), "Pangalan: " + name, "Mobile: " + phone,
+          line ? "WhatsApp: " + line : "", "Address: " + addr].filter(Boolean).join(String.fromCharCode(10));
+        pre.textContent = orderText;
+        document.getElementById("ty-code").textContent = c;
+        document.querySelectorAll(".js-msg-order").forEach((x) => { x.href = MS_URL ? MS_URL + "?text=" + encodeURIComponent(orderText) : "#order"; });
+        document.querySelectorAll(".js-wa-order").forEach((x) => { x.href = LINE_URL; });
+      };
+      render(code);
+      document.getElementById("ty-phone").textContent = phone;
+      setStat("wait", "Ipinapadala ang order sa shop…");
+      if (window.fbq) {
+        fbq("track", "CompleteRegistration", { value: K.price, currency: "PHP", content_name: order.product, status: true }, { eventID: code });
+        fbq("track", "Purchase", { value: K.price, currency: "PHP", content_name: order.product }, { eventID: code + "-p" });
+      }
+      form.reset(); syncPkg();
+      wrap.hidden = true; done.hidden = false;
+      document.getElementById("order").scrollIntoView({ behavior: "smooth", block: "start" });
+      done.focus({ preventScroll: true });
+      sending = false;
+      keepOrder(order);
+      const out = await sendOrder(order);
+      if (out && out.ok) {
+        dropOrder(order.code);
+        if (out.code && out.code !== code) render(out.code);
+        setStat("ok", "Natanggap na ng shop ang order");
+      } else {
+        setStat("bad", "Hindi pa naipadala ang order. Pindutin ang \"Ipadala ang order sa WhatsApp\" sa ibaba");
+      }
+    });
+
+    // gửi đơn: timeout 25s, thử lại 1 lần; đơn chưa gửi được giữ trong máy khách, mở trang lại tự gửi tiếp
+    function setStat(kind, text) { const st = document.getElementById("ty-stat"); st.className = "ty-stat" + (kind === "wait" ? "" : " " + kind); st.querySelector("span").textContent = text; }
+    async function postOnce(order) {
+      const ac = "AbortController" in window ? new AbortController() : null;
+      const t = ac ? setTimeout(() => ac.abort(), 25000) : 0;
+      try {
+        const res = await fetch(ORDER_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(order), keepalive: true, signal: ac ? ac.signal : undefined });
+        return await res.json();
+      } catch (err) { return null; } finally { clearTimeout(t); }
+    }
+    async function sendOrder(order) {
+      if (!ORDER_URL) return null;
+      let out = await postOnce(order);
+      if (!out) { await new Promise((r) => setTimeout(r, 1500)); out = await postOnce(order); }
+      return out;
+    }
+    const PKEY = "plo_pending";
+    const readP = () => { try { return JSON.parse(localStorage.getItem(PKEY) || "[]"); } catch (err) { return []; } };
+    const writeP = (a) => { try { a.length ? localStorage.setItem(PKEY, JSON.stringify(a)) : localStorage.removeItem(PKEY); } catch (err) {} };
+    function keepOrder(o) { writeP(readP().filter((x) => x.code !== o.code).concat(o).slice(-5)); }
+    function dropOrder(c) { writeP(readP().filter((x) => x.code !== c)); }
+    readP().forEach(async (o) => { const out = await postOnce(o); if (out && out.ok) dropOrder(o.code); });
+
+    if (window.fbq) fbq("track", "ViewContent", { content_name: "Render AI", value: 999, currency: "PHP" });
+    let fbIC = false;
+    form.addEventListener("focusin", () => { if (!fbIC && window.fbq) { fbIC = true; fbq("track", "InitiateCheckout", { content_name: "Render AI", value: P[pkg()].price, currency: "PHP" }); } });
+    document.addEventListener("click", (e) => { const a = e.target.closest('a[href*="wa.me"], a[href*="whatsapp"], a[href*="m.me/"]'); if (a && window.fbq) fbq("track", "Contact", { content_name: a.href.includes("m.me/") ? "Messenger" : "WhatsApp" }); });
+
+    document.querySelectorAll(".js-msg-order").forEach((a) => a.addEventListener("click", () => { try { navigator.clipboard.writeText(orderText); } catch (err) {} }));
+    document.querySelectorAll(".js-wa-order").forEach((a) => a.addEventListener("click", () => { try { navigator.clipboard.writeText(orderText); } catch (err) {} }));
+    document.getElementById("edit-order").addEventListener("click", () => { done.hidden = true; wrap.hidden = false; });
+    const copyBtn = document.getElementById("copy-order");
+    copyBtn.addEventListener("click", () => {
+      const ok = () => { copyBtn.textContent = "Nakopya na"; setTimeout(() => (copyBtn.textContent = "Kopyahin ang detalye"), 1800); };
+      const fb = () => { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = "Pindutin ang Ctrl+C"; };
+      try { navigator.clipboard.writeText(orderText).then(ok, fb); } catch (err) { fb(); }
+    });
+  })();
+</script>
+</body>
+</html>
